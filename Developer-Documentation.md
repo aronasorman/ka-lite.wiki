@@ -1,18 +1,19 @@
 How to contribute
 ===
 
-Firstly, thank you for being willing to offer your time to contribute to the KA Lite efforts! The project is run by volunteers dedicated to helping make educational materials more accessible to those in need, and every contribution makes a difference. Feel free to follow the instructions below to start playing with the codebase, but you may want to [contact us](http://jamiealexandre.com/contact/) to figure out what would be good for you to work on.
+Firstly, thank you for being willing to offer your time to contribute to the KA Lite efforts! The project is run by volunteers dedicated to helping make educational materials more accessible to those in need, and every contribution makes a difference. Feel free to follow the instructions below to start playing with the codebase, but you may want to [contact us](http://jamiealexandre.com/contact/) to figure out what would be good for you to work on, or take a look at the [GitHub issues page](https://github.com/jamalex/ka-lite/issues), and jump right in!
 
 ### Getting started
 
-1. Fork the main KA Lite repository (signing up for a GitHub account first, if needed).
-2. Clone your own repository:
+1. Fork the main KA Lite repository ([signing up for a GitHub account](https://help.github.com/categories/54/articles) first, if needed).
+2. Clone your own repository (the one you forked), e.g.:
 `git clone --recursive git@github.com:YOURACCOUNTNAME/ka-lite.git`)
-3. Switch to the `develop` branch, which is where any commits you make should go (unless you want to make a feature branch): `git checkout develop` (we are roughly following the [successful git branching model](http://nvie.com/posts/a-successful-git-branching-model/) conventions, though we haven't moved to doing release and hotfix branches yet)
+3. Switch to the `develop` branch, which is where any commits you make should go (unless you want to make a feature branch): `git checkout develop` (we are roughly following the [successful git branching model](http://nvie.com/posts/a-successful-git-branching-model/) conventions, though we haven't moved to using release and hotfix branches yet)
 4. In the `ka-lite/kalite` directory, add a file called `local_settings.py`, and put `DEBUG = True` in it.
-5. Open two terminal/shell windows, in the `ka-lite/kalite` directory. In one, run `python manage.py runserver` (to start the Django development server), and in the other, run `python manage.py cronserver 5` (to run the background processing script, which does things like download requested videos).
-6. Load http://127.0.0.1:8000/ to view the server running in development mode.
-7. Make your changes, then commit and push them. Initiate a pull request targeting the `jamalex/ka-lite/develop` branch (by default it may have selected the `master` branch).
+5. Run the `install.sh` (Linux/OSX) or `install.bat` script (in the `ka-lite` directory) to initialize the database. (Take a look inside the file to get a sense of what it's doing).
+6. Open two terminal/shell windows, in the `ka-lite/kalite` directory. In one, run `python manage.py runserver` (to start the Django development server), and in the other, run `python manage.py cronserver 5` (to run the background processing script, which does things like download requested videos).
+7. Load http://127.0.0.1:8000/ to view the server running in development mode.
+8. Make your changes, then commit and push them. Initiate a pull request targeting the `jamalex/ka-lite/develop` branch (by default it may have selected the `master` branch).
 
 Guidelines
 ===
