@@ -4,6 +4,7 @@
 Ever wonder what C functions for every line Python code you have? Well wonder no more, Aron's digging through the source code.
 
 ***Importing***
+
 In Python:
 ```python
 from kalite.local_settings import INSTALLED_APPS
