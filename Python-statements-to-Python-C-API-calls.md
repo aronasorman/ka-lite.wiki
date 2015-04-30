@@ -15,7 +15,7 @@ PyObject_SetAttrString
 PyObject_SetAttr
 PyTypeObject *tp, tp->setattro
 ```
-With `setattro` usually `PyObject_GenericSetAttr`, so:
+With `setattro` is usually `PyObject_GenericSetAttr` unless overriden, so the following Python C functions will be called:
 ```C
 PyObject_GenericSetAttr
 _PyObject_GenericSetAttrWithDict
